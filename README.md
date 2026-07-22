@@ -1,74 +1,85 @@
-# 👋 Hi, I'm Priyanka Pandit
+# Hi there 👋 I'm Priyanka Pandit
 
-☁️ AWS Certified Cloud Practitioner | 🚀 Cloud & DevOps Engineer | 🐧 Linux | 🐍 Python | ⚡ CI/CD Enthusiast
+<p align="center">
 
-📍 Pune, Maharashtra, India (Flexible)
+Cloud Engineer • AWS Certified • DevOps Enthusiast • Linux • Python
 
-📧 Email: priyankapandit267@gmail.com
-
-💼 LinkedIn: https://www.linkedin.com/in/priyanka-pandit07
-
-💻 GitHub: https://github.com/Priyanka1200
+</p>
 
 ---
 
-# 🚀 About Me
+## 🚀 About Me
 
-I'm an MCA graduate passionate about **Cloud Computing, AWS, DevOps, and Automation**.
+🎓 MCA Graduate
 
-I enjoy building cloud infrastructure, automating deployments, and working with Linux servers.
+☁️ AWS Certified Cloud Practitioner
 
-I am currently looking for **Cloud Engineer**, **CloudOps Engineer**, **AWS Cloud Support**, **DevOps Engineer**, and **Site Reliability Engineer (SRE)** opportunities.
+💻 Passionate about Cloud Infrastructure, DevOps & Automation
+
+🐧 Linux Enthusiast
+
+🚀 Currently building real-world AWS & DevOps projects
+
+📍 Pune, Maharashtra, India
+
+---
+
+## 🌐 Connect With Me
+
+📧 **Email**
+
+priyankapandit267@gmail.com
+
+💼 **LinkedIn**
+
+https://www.linkedin.com/in/priyanka-pandit07
+
+💻 **GitHub**
+
+https://github.com/Priyanka1200
 
 ---
 
 # 🛠 Tech Stack
 
-## ☁️ Cloud
+### Cloud
 
 - AWS EC2
-- S3
 - IAM
+- S3
 - Lambda
-- API Gateway
 - VPC
-- Route 53
-- RDS
-- EBS
+- API Gateway
+- Route53
 - CloudWatch
 - SNS
+- EBS
+- RDS
+- DynamoDB
 
----
+### DevOps
 
-## ⚙️ DevOps
-
+- Docker
 - Git
 - GitHub
 - GitHub Actions
 - Jenkins
-- Docker
 - CI/CD
 - Linux
 - Bash
 
----
-
-## 💻 Programming
+### Programming
 
 - Python
 - JavaScript
 
----
-
-## 🌐 Frontend
+### Frontend
 
 - HTML
 - CSS
 - Bootstrap
 
----
-
-## 🗄 Databases
+### Database
 
 - MySQL
 - DynamoDB
@@ -77,61 +88,63 @@ I am currently looking for **Cloud Engineer**, **CloudOps Engineer**, **AWS Clou
 
 # 🚀 Featured Projects
 
-## ☁️ Cloud Infrastructure Monitoring & Automation on AWS
+## ☁️ Cloud Infrastructure Monitoring & Automation
 
-**Tech Stack**
+**AWS | EC2 | EBS | CloudWatch | SNS | Linux | Python**
 
-AWS • EC2 • EBS • CloudWatch • SNS • Python • Linux
+✔ Apache Web Server Deployment
 
-### Highlights
+✔ EBS Persistent Storage
 
-- Hosted application on Amazon EC2
-- Configured Apache Web Server
-- Attached persistent EBS Storage
-- Implemented CloudWatch Monitoring
-- SNS Email Alerts
-- Automated Daily AMI Backup
-- Linux Administration
+✔ CloudWatch Monitoring
+
+✔ SNS Alerts
+
+✔ Automated AMI Backups
+
+✔ Linux Administration
 
 ---
 
 ## ☁️ Serverless Student Management System
 
-**Tech Stack**
+**AWS Lambda | API Gateway | DynamoDB | IAM | S3 | Python**
 
-AWS Lambda • API Gateway • DynamoDB • S3 • IAM • Python
+✔ Serverless CRUD Application
 
-### Highlights
+✔ REST APIs
 
-- Serverless CRUD Application
-- Hosted Frontend on S3
-- REST APIs using API Gateway
-- Python Lambda Functions
-- DynamoDB Integration
-- IAM Roles
-- CORS Configuration
+✔ Lambda Functions
+
+✔ IAM Roles
+
+✔ CORS Configuration
 
 ---
 
-## 🚀 Automated CI/CD Pipeline for React App
+## 🚀 React CI/CD Deployment Pipeline
 
-**Tech Stack**
+**GitHub Actions | AWS EC2 | Apache | Linux | Bash**
 
-GitHub Actions • AWS EC2 • Apache • React • Linux • Bash
+✔ Automated CI/CD Pipeline
 
-### Highlights
+✔ Production Deployment
 
-- Fully Automated CI/CD Pipeline
-- Zero-touch Deployment
-- Backup & Rollback Automation
-- SSH-based Secure Deployment
-- Production Deployment Workflow
+✔ Backup & Rollback
+
+✔ SSH Secure Deployment
+
+✔ Zero-Touch Deployment
 
 ---
 
 # 📜 Certifications
 
-✅ AWS Certified Cloud Practitioner
+✅ AWS Certified Cloud Practitioner (CLF-C02)
+
+🔗 Credential Verification
+
+(https://drive.google.com/file/d/102OQTr7foj2mbs-6Rgd92_lOnE37g_pv/view)
 
 ---
 
@@ -139,25 +152,37 @@ GitHub Actions • AWS EC2 • Apache • React • Linux • Bash
 
 - Kubernetes
 - Terraform
-- Amazon EKS
 - Helm
-- AI + AWS
+- Amazon EKS
+- AI for Cloud & DevOps
 - Platform Engineering
 
 ---
 
-# 📊 GitHub Stats
+# 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Priyanka1200&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Priyanka1200&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanka1200&layout=compact)
+![GitHub Streak](https://streak-stats.demolab.com?user=Priyanka1200&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanka1200&layout=compact&theme=tokyonight)
 
 ---
 
-# 🤝 Let's Connect
+# 🤝 Open To
 
-📧 Email: priyankapandit267@gmail.com
+✅ Cloud Engineer
 
-💼 LinkedIn: https://www.linkedin.com/in/priyanka-pandit07
+✅ AWS Cloud Support Engineer
 
-⭐ If you like my projects, feel free to star the repositories!
+✅ CloudOps Engineer
+
+✅ DevOps Engineer
+
+✅ Site Reliability Engineer (SRE)
+
+✅ Platform Engineer
+
+---
+
+⭐ Thanks for visiting my profile!
