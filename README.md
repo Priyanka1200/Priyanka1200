@@ -1,88 +1,93 @@
-# Hi there 👋 I'm Priyanka Pandit
+# 👋 Hi, I'm Priyanka Pandit
 
-<p align="center">
+🎓 **MCA Graduate** | ☁️ **AWS Certified Cloud Practitioner** | 🚀 **Cloud & DevOps Enthusiast** | 🐧 **Linux** | 🐍 **Python**
 
-Cloud Engineer • AWS Certified • DevOps Enthusiast • Linux • Python
+📍 Pune, Maharashtra, India *(Open to Relocation)*
 
-</p>
+📧 **Email:** priyankapandit267@gmail.com
 
----
+💼 **LinkedIn:** https://www.linkedin.com/in/priyanka-pandit07
 
-## 🚀 About Me
-
-🎓 MCA Graduate
-
-☁️ AWS Certified Cloud Practitioner
-
-💻 Passionate about Cloud Infrastructure, DevOps & Automation
-
-🐧 Linux Enthusiast
-
-🚀 Currently building real-world AWS & DevOps projects
-
-📍 Pune, Maharashtra, India
+💻 **GitHub:** https://github.com/Priyanka1200
 
 ---
 
-## 🌐 Connect With Me
+# 🎯 Career Objective
 
-📧 **Email**
-
-priyankapandit267@gmail.com
-
-💼 **LinkedIn**
-
-https://www.linkedin.com/in/priyanka-pandit07
-
-💻 **GitHub**
-
-https://github.com/Priyanka1200
+Motivated MCA graduate passionate about **Cloud Computing, AWS, and DevOps**. Seeking an entry-level opportunity where I can apply my knowledge of **AWS, Linux, Python, Docker, Git, and CI/CD** to build scalable cloud infrastructure, automate deployments, and continuously grow as a Cloud Engineer.
 
 ---
 
-# 🛠 Tech Stack
+# 🏆 AWS Certification
 
-### Cloud
+<a href="https://www.credly.com/badges/ecf3e632-b95c-417f-9044-0184e95bdbbc/public_url">
+<img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+</a>
 
-- AWS EC2
-- IAM
-- S3
-- Lambda
-- VPC
-- API Gateway
-- Route53
-- CloudWatch
-- SNS
-- EBS
-- RDS
-- DynamoDB
+**AWS Certified Cloud Practitioner (CLF-C02)**
 
-### DevOps
+🔗 **Verify Credential**
 
-- Docker
-- Git
-- GitHub
-- GitHub Actions
-- Jenkins
-- CI/CD
-- Linux
-- Bash
+https://www.credly.com/badges/ecf3e632-b95c-417f-9044-0184e95bdbbc/public_url
 
-### Programming
+---
 
-- Python
-- JavaScript
+# 🛠️ Technical Skills
 
-### Frontend
+### 💻 Programming
 
-- HTML
-- CSS
-- Bootstrap
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Basic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Database
+---
 
-- MySQL
-- DynamoDB
+### ☁️ Cloud (AWS)
+
+![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![EC2](https://img.shields.io/badge/EC2-orange?style=for-the-badge)
+![S3](https://img.shields.io/badge/S3-red?style=for-the-badge)
+![IAM](https://img.shields.io/badge/IAM-232F3E?style=for-the-badge)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-8C4FFF?style=for-the-badge)
+
+**Services**
+
+EC2 • S3 • IAM • Lambda • API Gateway • VPC • Route 53 • RDS • EBS • CloudWatch • SNS • DynamoDB
+
+---
+
+### 🚀 DevOps
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions)
+
+**Tools**
+
+Git • GitHub • GitHub Actions • Docker • CI/CD
+
+---
+
+### 🌐 Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap)
+
+---
+
+### 🗄️ Database
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge)
+
+---
+
+### 🧰 Operating Systems
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows)
 
 ---
 
@@ -90,15 +95,15 @@ https://github.com/Priyanka1200
 
 ## ☁️ Cloud Infrastructure Monitoring & Automation
 
-**AWS | EC2 | EBS | CloudWatch | SNS | Linux | Python**
+**AWS • EC2 • EBS • CloudWatch • SNS • Linux • Python**
 
 ✔ Apache Web Server Deployment
 
-✔ EBS Persistent Storage
+✔ Persistent EBS Storage
 
 ✔ CloudWatch Monitoring
 
-✔ SNS Alerts
+✔ SNS Email Alerts
 
 ✔ Automated AMI Backups
 
@@ -108,7 +113,7 @@ https://github.com/Priyanka1200
 
 ## ☁️ Serverless Student Management System
 
-**AWS Lambda | API Gateway | DynamoDB | IAM | S3 | Python**
+**AWS Lambda • API Gateway • DynamoDB • IAM • S3 • Python**
 
 ✔ Serverless CRUD Application
 
@@ -118,33 +123,21 @@ https://github.com/Priyanka1200
 
 ✔ IAM Roles
 
-✔ CORS Configuration
+✔ DynamoDB Integration
 
 ---
 
 ## 🚀 React CI/CD Deployment Pipeline
 
-**GitHub Actions | AWS EC2 | Apache | Linux | Bash**
+**GitHub Actions • AWS EC2 • Apache • Linux • Bash**
 
 ✔ Automated CI/CD Pipeline
 
-✔ Production Deployment
+✔ Zero-Touch Deployment
 
 ✔ Backup & Rollback
 
-✔ SSH Secure Deployment
-
-✔ Zero-Touch Deployment
-
----
-
-# 📜 Certifications
-
-✅ AWS Certified Cloud Practitioner (CLF-C02)
-
-🔗 Credential Verification
-
-(https://drive.google.com/file/d/102OQTr7foj2mbs-6Rgd92_lOnE37g_pv/view)
+✔ Secure SSH Deployment
 
 ---
 
@@ -152,24 +145,13 @@ https://github.com/Priyanka1200
 
 - Kubernetes
 - Terraform
-- Helm
 - Amazon EKS
+- Advanced AWS
 - AI for Cloud & DevOps
-- Platform Engineering
 
 ---
 
-# 📈 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Priyanka1200&show_icons=true&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Priyanka1200&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanka1200&layout=compact&theme=tokyonight)
-
----
-
-# 🤝 Open To
+# 🤝 Looking For
 
 ✅ Cloud Engineer
 
@@ -181,8 +163,6 @@ https://github.com/Priyanka1200
 
 ✅ Site Reliability Engineer (SRE)
 
-✅ Platform Engineer
-
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ **Thank you for visiting my GitHub profile!**
