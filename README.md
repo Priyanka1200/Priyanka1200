@@ -1,119 +1,163 @@
-# 👋 Hi, I'm Priyanka Pandit  
+# 👋 Hi, I'm Priyanka Pandit
 
-🎓 **MCA Graduate** | ☁️ **AWS & Cloud Enthusiast** | 🐧 **Linux Learner** | 🐍 **Python**  
+☁️ AWS Certified Cloud Practitioner | 🚀 Cloud & DevOps Engineer | 🐧 Linux | 🐍 Python | ⚡ CI/CD Enthusiast
 
-📍 Pune, Maharashtra (Flexible)  
-📧 priyankapandit267@gmail.com  
-🔗 [LinkedIn](#) | 💻 [GitHub](#)
+📍 Pune, Maharashtra, India (Flexible)
 
----
+📧 Email: priyankapandit267@gmail.com
 
-## 🎯 Career Objective  
+💼 LinkedIn: https://www.linkedin.com/in/priyanka-pandit07
 
-Motivated MCA graduate seeking an **entry-level role / internship** where I can apply my skills in **Python, AWS, Linux, and Frontend development** to support **cloud operations, automation, and technical support tasks**, while continuously learning and growing in a real-world environment.
+💻 GitHub: https://github.com/Priyanka1200
 
 ---
 
-## 🛠️ Technical Skills  
+# 🚀 About Me
 
-### 💻 Programming  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Basic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+I'm an MCA graduate passionate about **Cloud Computing, AWS, DevOps, and Automation**.
 
----
+I enjoy building cloud infrastructure, automating deployments, and working with Linux servers.
 
-### ☁️ Cloud (AWS)  
-![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![EC2](https://img.shields.io/badge/EC2-orange?style=for-the-badge)
-![S3](https://img.shields.io/badge/S3-red?style=for-the-badge)
-![Lambda](https://img.shields.io/badge/Lambda-yellow?style=for-the-badge)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-blue?style=for-the-badge)
-![CloudWatch](https://img.shields.io/badge/CloudWatch-lightgrey?style=for-the-badge)
-
-**Services:** EC2, RDS, S3, IAM, Lambda, VPC, Route 53, API Gateway, EBS, CloudWatch, SNS  
+I am currently looking for **Cloud Engineer**, **CloudOps Engineer**, **AWS Cloud Support**, **DevOps Engineer**, and **Site Reliability Engineer (SRE)** opportunities.
 
 ---
 
-### 🌐 Frontend  
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+# 🛠 Tech Stack
+
+## ☁️ Cloud
+
+- AWS EC2
+- S3
+- IAM
+- Lambda
+- API Gateway
+- VPC
+- Route 53
+- RDS
+- EBS
+- CloudWatch
+- SNS
 
 ---
 
-### 🗄️ Database  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-AWS-blue?style=for-the-badge)
+## ⚙️ DevOps
+
+- Git
+- GitHub
+- GitHub Actions
+- Jenkins
+- Docker
+- CI/CD
+- Linux
+- Bash
 
 ---
 
-### 🧰 Tools & OS  
-![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows)
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+## 💻 Programming
+
+- Python
+- JavaScript
 
 ---
 
-## 🚀 Projects  
+## 🌐 Frontend
 
-### 🔹 EC2–EBS–CloudWatch Server Deployment & Automation  
-**Tech:** AWS | Linux | Python  
-
-- Deployed and configured **Apache Web Server** on Amazon EC2 (Amazon Linux)  
-- Attached and mounted **EBS volume** for persistent website storage  
-- Configured **CloudWatch CPU alarms** with **SNS email notifications**  
-- Automated **daily AMI backups using Python** with cron jobs  
-- Strengthened Linux skills: CLI, permissions, services  
+- HTML
+- CSS
+- Bootstrap
 
 ---
 
-### 🔹 Serverless Student Management App  
-**Tech:** AWS Lambda | API Gateway | DynamoDB | S3 | Python  
+## 🗄 Databases
 
-- Built a **serverless CRUD application** using AWS services  
-- Hosted frontend on **S3 Static Website Hosting**  
-- Created **GET & POST APIs** using API Gateway  
-- Developed **Python Lambda functions** for data operations  
-- Implemented **IAM roles & CORS** for secure communication  
+- MySQL
+- DynamoDB
 
 ---
 
-### 🔹 CloudExpense Lite – Daily Expense Tracker  
-**Tech:** EC2 | Apache | HTML | CSS | JavaScript  
+# 🚀 Featured Projects
 
-- Deployed web application on **AWS EC2**  
-- Designed a **responsive frontend UI**  
-- Configured **Apache2 web server**  
-- Managed **Security Groups & inbound rules**  
-- Learned real-world EC2 server setup and hardening  
+## ☁️ Cloud Infrastructure Monitoring & Automation on AWS
 
----
+**Tech Stack**
 
-## 🎓 Education  
+AWS • EC2 • EBS • CloudWatch • SNS • Python • Linux
 
-🎓 **Master of Computer Application (MCA)**  
-R. C. Patel Institute of Technology, Shirpur  
-*Aug 2023 – Aug 2025*  
+### Highlights
 
-🎓 **Bachelor of Computer Application (BCA)**  
-Moolji Jaitha College, Jalgaon  
-*June 2020 – June 2023*  
+- Hosted application on Amazon EC2
+- Configured Apache Web Server
+- Attached persistent EBS Storage
+- Implemented CloudWatch Monitoring
+- SNS Email Alerts
+- Automated Daily AMI Backup
+- Linux Administration
 
 ---
 
-## 🌱 Currently Learning  
+## ☁️ Serverless Student Management System
 
-- AWS Monitoring & Automation  
-- Linux Administration  
-- Python for Cloud Automation  
-- DevOps Fundamentals  
+**Tech Stack**
+
+AWS Lambda • API Gateway • DynamoDB • S3 • IAM • Python
+
+### Highlights
+
+- Serverless CRUD Application
+- Hosted Frontend on S3
+- REST APIs using API Gateway
+- Python Lambda Functions
+- DynamoDB Integration
+- IAM Roles
+- CORS Configuration
 
 ---
 
-## 🤝 Let's Connect  
+## 🚀 Automated CI/CD Pipeline for React App
 
-💼 Open to **Internships / Entry-Level Roles**  
-📬 Feel free to reach out via **LinkedIn or Email**  
+**Tech Stack**
 
-⭐ *Thanks for visiting my GitHub profile!*  
+GitHub Actions • AWS EC2 • Apache • React • Linux • Bash
+
+### Highlights
+
+- Fully Automated CI/CD Pipeline
+- Zero-touch Deployment
+- Backup & Rollback Automation
+- SSH-based Secure Deployment
+- Production Deployment Workflow
+
+---
+
+# 📜 Certifications
+
+✅ AWS Certified Cloud Practitioner
+
+---
+
+# 🌱 Currently Learning
+
+- Kubernetes
+- Terraform
+- Amazon EKS
+- Helm
+- AI + AWS
+- Platform Engineering
+
+---
+
+# 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Priyanka1200&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanka1200&layout=compact)
+
+---
+
+# 🤝 Let's Connect
+
+📧 Email: priyankapandit267@gmail.com
+
+💼 LinkedIn: https://www.linkedin.com/in/priyanka-pandit07
+
+⭐ If you like my projects, feel free to star the repositories!
